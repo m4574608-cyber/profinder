@@ -6,12 +6,16 @@
 <meta name="theme-color" content="#101827">
 <meta name="description" content="PROFINDER — сервис поиска специалистов и услуг по городам России. Демонстрационная версия.">
 <title>PROFINDER — Найти специалиста</title>
+<meta property="og:title" content="PROFINDER — найти специалиста">
+<meta property="og:description" content="Поиск мастеров и специалистов по городам России. Демонстрационная версия.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://m4574608-cyber.github.io/profinder/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23356DFF'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3EPF%3C/text%3E%3C/svg%3E">
 <style>
 :root{--ink:#111827;--muted:#667085;--blue:#356DFF;--blue2:#2457dc;--line:#e8ebf1;--soft:#f5f7fb;--white:#fff}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input{font:inherit}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
 header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;background:#fff}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{font-size:23px;font-weight:850;letter-spacing:-1.2px}.logo span{color:var(--blue)}.links{display:flex;gap:28px;color:#505b6e;font-size:14px}.navright{display:flex;align-items:center;gap:12px}.city{border:0;background:transparent;color:#465166;font-size:14px;cursor:pointer}.login{border:1px solid var(--line);background:#fff;border-radius:11px;padding:11px 16px;font-weight:650;cursor:pointer}
 .hero{background:linear-gradient(125deg,#101827 0%,#172844 65%,#1c3768 100%);color:#fff;padding:78px 0 72px;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff18;border-radius:50%;right:-110px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}.hero-inner{position:relative;z-index:1;max-width:780px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#b8cbff;background:#ffffff12;border:1px solid #ffffff20;border-radius:30px;padding:8px 12px;font-size:12px;font-weight:650;letter-spacing:.2px}.dot{width:7px;height:7px;background:#68e0b2;border-radius:50%}h1{font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-2.7px;margin:23px 0 18px;max-width:760px}.hero p{font-size:17px;line-height:1.65;color:#c4ccda;max-width:590px;margin:0 0 30px}.search{background:#fff;padding:8px;border-radius:16px;display:flex;gap:8px;max-width:760px;box-shadow:0 18px 50px #0003}.field{display:flex;align-items:center;gap:10px;flex:1;padding:0 13px;min-width:0}.field svg{width:19px;height:19px;stroke:#7c8798;flex:none}.field input{width:100%;border:0;outline:0;padding:13px 0;color:var(--ink);min-width:0;font-size:14px}.search button,.primary{border:0;background:var(--blue);color:#fff;border-radius:11px;padding:0 23px;font-weight:700;cursor:pointer;transition:.2s}.search button:hover,.primary:hover{background:var(--blue2)}.hero-note{font-size:12px!important;color:#aebbd0!important;margin:14px 0 0!important}
-.stats{display:flex;gap:38px;margin-top:36px}.stat strong{display:block;font-size:20px}.stat span{font-size:12px;color:#aebbd0}
 section{padding:66px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.kicker{font-size:12px;color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.2px}.section-head h2{font-size:30px;letter-spacing:-1px;margin:8px 0 0}.section-head p{color:var(--muted);font-size:14px;margin:8px 0 0}.all{color:var(--blue);font-weight:700;font-size:13px;white-space:nowrap}
 .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.cat{border:1px solid var(--line);border-radius:17px;padding:20px;transition:.2s;background:#fff}.cat:hover{border-color:#b8caff;transform:translateY(-2px);box-shadow:0 12px 30px #1728440c}.cat-icon{width:44px;height:44px;border-radius:13px;background:#eef3ff;display:grid;place-items:center;font-size:22px;margin-bottom:17px}.cat strong{display:block;font-size:15px}.cat small{display:block;color:var(--muted);margin-top:6px;font-size:12px}
 .how{background:var(--soft)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{background:#fff;border:1px solid var(--line);border-radius:17px;padding:23px}.num{font-size:12px;color:var(--blue);font-weight:800}.step h3{font-size:17px;margin:13px 0 8px}.step p{font-size:13px;color:var(--muted);line-height:1.6;margin:0}
@@ -28,7 +32,16 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:#7a8495;font-size:1
 .f{margin-bottom:13px}.f label{display:block;font-size:13px;font-weight:650;margin-bottom:6px}.f input,.f select,.f textarea{width:100%;border:1px solid #d5dbe7;border-radius:11px;padding:12px 13px;font-size:16px;color:var(--ink);background:#fff;outline:0;font-family:inherit}.f textarea{min-height:96px;resize:vertical}.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #356dff22}.f .bad{border-color:#d92d20}.err{display:block;color:#d92d20;font-size:12px;margin-top:5px}.hint{display:block;color:var(--muted);font-size:12px;margin-top:5px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .check{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.5;color:#465166;margin:4px 0 6px}.check input{width:20px;height:20px;margin-top:1px;flex:none}.submit{width:100%;height:50px;font-size:15px;margin-top:10px}
 .result textarea{width:100%;min-height:160px;border:1px solid #d5dbe7;border-radius:11px;padding:12px;font-size:14px;margin:12px 0;font-family:inherit;line-height:1.5}.btns{display:flex;gap:10px}.btn2{border:1px solid var(--line);background:#fff;border-radius:11px;padding:12px 16px;font-weight:650;cursor:pointer}.result .pro{margin-top:12px}.result .pro:hover{box-shadow:none;border-color:var(--line)}
-@media(max-width:760px){.pros{grid-template-columns:1fr}.field input{font-size:16px}.modal{padding:20px}.row2{grid-template-columns:1fr}.btns{flex-direction:column}.btn2,.btns .primary{width:100%;height:48px}.wrap{width:min(100% - 32px,560px)}header{height:66px}.links{display:none}.city{font-size:12px}.login{padding:9px 11px;font-size:12px}.logo{font-size:21px}.hero{padding:58px 0 48px}h1{letter-spacing:-1.8px}.hero p{font-size:15px}.search{flex-direction:column;padding:10px;border-radius:14px}.field{padding:0 7px}.search button{height:48px}.stats{gap:22px}.stat strong{font-size:18px}section{padding:48px 0}.section-head h2{font-size:25px}.categories{grid-template-columns:repeat(2,1fr);gap:10px}.cat{padding:16px}.steps{grid-template-columns:1fr}.cta{padding:25px;display:block}.cta .primary{margin-top:20px;width:100%;height:48px}.foot{align-items:flex-start;flex-direction:column}}
+@media(max-width:760px){.pros{grid-template-columns:1fr}.field input{font-size:16px}.search .field+.field{max-width:none!important;border-left:0!important;border-top:1px solid #e8ebf1}.modal{padding:20px}.row2{grid-template-columns:1fr}.btns{flex-direction:column}.btn2,.btns .primary{width:100%;height:48px}.wrap{width:min(100% - 32px,560px)}header{height:66px}.links{display:none}.city{font-size:12px}.login{padding:9px 11px;font-size:12px}.logo{font-size:21px}.hero{padding:58px 0 48px}h1{letter-spacing:-1.8px}.hero p{font-size:15px}.search{flex-direction:column;padding:10px;border-radius:14px}.field{padding:0 7px}.search button{height:48px}.stats{gap:22px}.stat strong{font-size:18px}section{padding:48px 0}.section-head h2{font-size:25px}.categories{grid-template-columns:repeat(2,1fr);gap:10px}.cat{padding:16px}.steps{grid-template-columns:1fr}.cta{padding:25px;display:block}.cta .primary{margin-top:20px;width:100%;height:48px}.foot{align-items:flex-start;flex-direction:column}}
+section{scroll-margin-top:8px}
+.popular{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center;font-size:12px;color:#aebbd0}.popular button{border:1px solid #ffffff30;background:#ffffff10;color:#fff;border-radius:30px;padding:8px 12px;font-size:13px;cursor:pointer}
+.cat{text-align:left;cursor:pointer;color:var(--ink)}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:18px}.toolbar .results-info{margin:0}.tools{display:flex;gap:8px;flex-wrap:wrap}.tools select,.tools button{border:1px solid var(--line);background:#fff;border-radius:11px;padding:10px 12px;font-size:13px;color:#465166;cursor:pointer}.tools button.on{background:#fff0f1;border-color:#ffc2c7;color:#b4232f;font-weight:700}
+.fav{margin-left:auto;align-self:flex-start;border:0;background:var(--soft);border-radius:50%;width:40px;height:40px;flex:none;font-size:20px;line-height:1;color:#98a2b3;cursor:pointer}.fav.on{color:#e5484d;background:#fff0f1}
+.faq{max-width:760px}.faq details{border:1px solid var(--line);border-radius:14px;padding:0 18px;margin-bottom:10px}.faq summary{cursor:pointer;font-weight:700;font-size:15px;padding:16px 0}.faq p{margin:0 0 16px;color:var(--muted);font-size:14px;line-height:1.6}
+:focus-visible{outline:3px solid #7aa0ff;outline-offset:2px}
+@media(max-width:760px){.tools{width:100%}.tools select{flex:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 <script src="https://telegram.org/js/telegram-web-app.js?64"></script>
 </head>
@@ -36,8 +49,8 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:#7a8495;font-size:1
 <header>
  <div class="wrap nav">
   <a class="logo" href="#">PRO<span>FINDER</span></a>
-  <nav class="links"><a href="#categories">Категории</a><a href="#catalog">Каталог</a><a href="#how">Как это работает</a><a href="#masters">Специалистам</a></nav>
-  <div class="navright"><button class="city" onclick="focusCity()">📍 Россия</button><button class="login" onclick="notify('Личный кабинет подключим на следующем этапе')">Войти</button></div>
+  <nav class="links"><a href="#categories">Категории</a><a href="#catalog">Каталог</a><a href="#how">Как это работает</a><a href="#faq">Вопросы</a><a href="#masters">Специалистам</a></nav>
+  <div class="navright"><button class="city" onclick="focusCity()">📍 Россия</button><button class="login" onclick="openRegister()">Я специалист</button></div>
  </div>
 </header>
 <main>
@@ -58,23 +71,22 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:#7a8495;font-size:1
      </div>
      <button type="submit">Найти</button>
     </form>
-    <p class="hero-note">Города России на выбор · Специалисты добавляются по мере запуска</p>
-    <div class="stats"><div class="stat"><strong>Города России</strong><span>Список для выбора</span></div><div class="stat"><strong>Удобно</strong><span>На телефоне и компьютере</span></div><div class="stat"><strong>Просто</strong><span>Без сложных форм</span></div></div>
+    <div class="popular"><span>Часто ищут:</span><button type="button" data-q="Электрик">Электрик</button><button type="button" data-q="Сантехник">Сантехник</button><button type="button" data-q="Репетитор">Репетитор</button><button type="button" data-q="Фотограф">Фотограф</button><button type="button" data-q="Уборка">Уборка</button></div>
    </div>
   </div>
  </div>
  <section id="categories">
   <div class="wrap">
-   <div class="section-head"><div><div class="kicker">Каталог услуг</div><h2>Что вам нужно?</h2><p>Выберите категорию, чтобы начать поиск.</p></div><a class="all" href="#categories">Все категории →</a></div>
+   <div class="section-head"><div><div class="kicker">Каталог услуг</div><h2>Что вам нужно?</h2><p>Выберите категорию, чтобы начать поиск.</p></div><a class="all" href="#catalog">Весь каталог →</a></div>
    <div class="categories">
-    <a class="cat" href="#" onclick="pick('Ремонт и строительство');return false"><div class="cat-icon">🛠️</div><strong>Ремонт и строительство</strong><small>Мастера, отделка, монтаж</small></a>
-    <a class="cat" href="#" onclick="pick('Электрики и сантехники');return false"><div class="cat-icon">🔌</div><strong>Электрика и сантехника</strong><small>Установка и ремонт</small></a>
-    <a class="cat" href="#" onclick="pick('Красота и уход');return false"><div class="cat-icon">✂️</div><strong>Красота и уход</strong><small>Парикмахеры, мастера</small></a>
-    <a class="cat" href="#" onclick="pick('Фото и видео');return false"><div class="cat-icon">📸</div><strong>Фото и видео</strong><small>Съёмка и монтаж</small></a>
-    <a class="cat" href="#" onclick="pick('Обучение');return false"><div class="cat-icon">📚</div><strong>Обучение</strong><small>Репетиторы и наставники</small></a>
-    <a class="cat" href="#" onclick="pick('Автоуслуги');return false"><div class="cat-icon">🚘</div><strong>Автоуслуги</strong><small>Ремонт и обслуживание</small></a>
-    <a class="cat" href="#" onclick="pick('Уборка');return false"><div class="cat-icon">🧹</div><strong>Уборка и помощь по дому</strong><small>Клининг и бытовые задачи</small></a>
-    <a class="cat" href="#" onclick="pick('Другое');return false"><div class="cat-icon">＋</div><strong>Другие услуги</strong><small>Найдём нужную категорию</small></a>
+    <button type="button" class="cat" onclick="pick('Ремонт и строительство')"><div class="cat-icon">🛠️</div><strong>Ремонт и строительство</strong><small>Мастера, отделка, монтаж</small></button>
+    <button type="button" class="cat" onclick="pick('Электрики и сантехники')"><div class="cat-icon">🔌</div><strong>Электрика и сантехника</strong><small>Установка и ремонт</small></button>
+    <button type="button" class="cat" onclick="pick('Красота и уход')"><div class="cat-icon">✂️</div><strong>Красота и уход</strong><small>Парикмахеры, мастера</small></button>
+    <button type="button" class="cat" onclick="pick('Фото и видео')"><div class="cat-icon">📸</div><strong>Фото и видео</strong><small>Съёмка и монтаж</small></button>
+    <button type="button" class="cat" onclick="pick('Обучение')"><div class="cat-icon">📚</div><strong>Обучение</strong><small>Репетиторы и наставники</small></button>
+    <button type="button" class="cat" onclick="pick('Автоуслуги')"><div class="cat-icon">🚘</div><strong>Автоуслуги</strong><small>Ремонт и обслуживание</small></button>
+    <button type="button" class="cat" onclick="pick('Уборка')"><div class="cat-icon">🧹</div><strong>Уборка и помощь по дому</strong><small>Клининг и бытовые задачи</small></button>
+    <button type="button" class="cat" onclick="pick('Другое')"><div class="cat-icon">＋</div><strong>Другие услуги</strong><small>Найдём нужную категорию</small></button>
    </div>
   </div>
  </section>
@@ -83,7 +95,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:#7a8495;font-size:1
    <div class="section-head"><div><div class="kicker">Каталог специалистов</div><h2 id="catTitle">Специалисты</h2><p>Фильтруйте по категории, услуге и городу.</p></div><a class="all" href="#" id="resetBtn">Сбросить фильтры</a></div>
    <div class="notice"><strong>Демонстрационная версия.</strong> Все карточки ниже — примеры для проверки поиска: имена вымышленные, контакты и цены условные. Реальных специалистов в каталоге пока нет, а в большинстве городов России они ещё не добавлены.</div>
    <div class="chips" id="chips" role="group" aria-label="Категории услуг"></div>
-   <p class="results-info" id="resInfo" aria-live="polite"></p>
+   <div class="toolbar"><p class="results-info" id="resInfo" aria-live="polite"></p><div class="tools"><button type="button" id="favBtn" aria-pressed="false">♥ Избранное</button><select id="sort" aria-label="Сортировка"><option value="">По порядку</option><option value="cheap">Сначала дешевле</option><option value="exp">Сначала дороже</option></select><button type="button" id="shareBtn">Поделиться</button></div></div>
    <div class="pros" id="pros"></div>
    <div id="emptyBox"></div>
   </div>
@@ -96,6 +108,15 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:#7a8495;font-size:1
     <div class="step"><div class="num">ШАГ 02</div><h3>Выберите исполнителя</h3><p>Сравните информацию о специалистах и условия работы.</p></div>
     <div class="step"><div class="num">ШАГ 03</div><h3>Обсудите детали</h3><p>Свяжитесь с исполнителем и договоритесь о заказе напрямую.</p></div>
    </div>
+  </div>
+ </section>
+ <section id="faq">
+  <div class="wrap faq">
+   <div class="section-head"><div><div class="kicker">Вопросы</div><h2>Коротко о сервисе</h2></div></div>
+   <details><summary>Специалисты в каталоге настоящие?</summary><p>Пока нет. Это демонстрационные карточки с вымышленными именами, чтобы показать, как работает поиск.</p></details>
+   <details><summary>Сколько стоит пользоваться?</summary><p>Сейчас сайт бесплатный: ни оплаты, ни регистрации для поиска нет.</p></details>
+   <details><summary>Куда уходят данные из форм?</summary><p>Никуда. Сервер пока не подключён, поэтому анкеты и заявки не отправляются и не сохраняются на сайте. Избранное хранится только в вашем браузере.</p></details>
+   <details><summary>Как стать специалистом?</summary><p>Нажмите «Стать специалистом», чтобы посмотреть, как будет выглядеть ваша карточка. Приём настоящих анкет откроется позже.</p></details>
   </div>
  </section>
  <section id="masters">
@@ -184,19 +205,34 @@ const PROFILES=[
 
 /* ===== ПОИСК И ФИЛЬТРЫ ===== */
 const $=function(id){return document.getElementById(id)};
-const state={category:'',service:'',city:''};
+const state={category:'',service:'',city:'',sort:'',favOnly:false};
+let favs=[];try{const saved=JSON.parse(localStorage.getItem('pf_favs'));if(Array.isArray(saved))favs=saved}catch(e){}
+function toggleFav(id){const i=favs.indexOf(id);if(i===-1)favs.push(id);else favs.splice(i,1);try{localStorage.setItem('pf_favs',JSON.stringify(favs))}catch(e){}render()}
+/* Поиск сохраняется в адресе страницы, чтобы ссылкой можно было поделиться */
+function searchURL(){const u=new URL(location.href);[['q',state.service],['city',state.city],['cat',state.category]].forEach(function(x){if(x[1])u.searchParams.set(x[0],x[1]);else u.searchParams.delete(x[0])});return u}
+function syncURL(){try{history.replaceState(history.state,'',searchURL())}catch(e){}}
+function loadURL(){const q=new URLSearchParams(location.search);state.service=(q.get('q')||'').slice(0,60);state.city=(q.get('city')||'').slice(0,60);const c=q.get('cat');state.category=CATEGORIES.indexOf(c)!==-1?c:'';$('service').value=state.service;$('location').value=state.city}
+/* Ссылка на Яндекс Форму для анкет специалистов. Пока пусто — работает предпросмотр. */
+const FORM_URL='';
 function esc(s){return String(s).replace(/[&<>"']/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]})}
 function norm(s){return String(s).toLowerCase().replace(/ё/g,'е').trim()}
 function stem(w){return w.length>5?w.slice(0,w.length-2):(w.length>3?w.slice(0,w.length-1):w)}
 function words(t){return norm(t).split(/[^a-zа-я0-9]+/).filter(function(w){return w.length>2}).map(stem)}
 function money(n){return Number(n).toLocaleString('ru-RU')+' ₽'}
+/* Бытовые слова → профессия, чтобы «течёт кран» находило сантехника */
+const SYNONYMS=[[/кран|труб|унитаз|засор|теч|протек/,'сантехник'],[/розет|провод|свет|люстр|щиток/,'электр'],[/стрич|прическ/,'парикмахер'],[/машин[ау] не|авто|подвеск/,'автомехан'],[/стирал|холодильн/,'бытовой техники'],[/убра|клинин|помыть/,'уборк'],[/плитк|обои|штукатур/,'ремонт квартир'],[/съемк|фотосесс/,'фотограф']];
 function filterProfiles(){
+ const q=norm(state.service);
+ const syn=SYNONYMS.filter(function(x){return x[0].test(q)}).map(function(x){return x[1]});
  const sw=words(state.service),cw=words(state.city);
  return PROFILES.filter(function(p){
   if(state.category&&p.category!==state.category)return false;
+  if(state.favOnly&&favs.indexOf(p.id)===-1)return false;
   const hay=norm(p.profession+' '+p.description+' '+p.tags.join(' '));
   const town=norm(p.city);
-  return sw.every(function(w){return hay.indexOf(w)!==-1})&&cw.every(function(w){return town.indexOf(w)!==-1});
+  const prof=norm(p.profession);
+  const hit=sw.every(function(w){return hay.indexOf(w)!==-1})||syn.some(function(w){return prof.indexOf(w)!==-1});
+  return hit&&cw.every(function(w){return town.indexOf(w)!==-1});
  });
 }
 function cardHTML(p){
@@ -206,7 +242,9 @@ function cardHTML(p){
  const contacts=p.preview?('Телефон: '+esc(p.phone)+(p.tg?' · Telegram: '+esc(p.tg):'')):'Контакты (пример): +7 (000) 000-00-00';
  const price=p.price?('от '+money(p.price)+'<small>'+esc(p.unit)+'</small>'):'По договорённости';
  const btn=p.preview?'':'<button class="primary" type="button" data-act="req" data-id="'+esc(p.id)+'">Оставить заявку</button>';
- return '<article class="pro"><div class="pro-top"><div class="ava">'+ini+'</div><div><strong>'+esc(p.name)+'</strong><small>'+esc(p.profession)+' · '+esc(p.city)+'</small></div></div>'
+ const liked=favs.indexOf(p.id)!==-1;
+ const fav=p.preview?'':'<button type="button" class="fav'+(liked?' on':'')+'" data-act="fav" data-id="'+esc(p.id)+'" aria-pressed="'+liked+'" aria-label="В избранное">♥</button>';
+ return '<article class="pro"><div class="pro-top"><div class="ava">'+ini+'</div><div><strong>'+esc(p.name)+'</strong><small>'+esc(p.profession)+' · '+esc(p.city)+'</small></div>'+fav+'</div>'
  +'<span class="badge">'+badge+'</span><p>'+esc(p.description)+'</p>'+(tags?'<div class="tags">'+tags+'</div>':'')
  +'<div class="contacts">'+contacts+'</div><div class="pro-bottom"><div class="price">'+price+'</div>'+btn+'</div></article>';
 }
@@ -216,12 +254,19 @@ function render(){
   return '<button type="button" class="chip'+(on?' on':'')+'" data-cat="'+(c==='Все'?'':esc(c))+'" aria-pressed="'+on+'">'+esc(c)+'</button>';
  }).join('');
  const list=filterProfiles();
- const filtered=state.category||state.service||state.city;
+ if(state.sort)list.sort(function(a,b){return state.sort==='cheap'?a.price-b.price:b.price-a.price});
+ const filtered=state.category||state.service||state.city||state.favOnly;
+ $('favBtn').classList.toggle('on',state.favOnly);$('favBtn').setAttribute('aria-pressed',state.favOnly);
+ $('favBtn').textContent='♥ Избранное'+(favs.length?' ('+favs.length+')':'');
+ syncURL();
  $('catTitle').textContent=(state.service||state.category||'Все специалисты')+(state.city?' — '+state.city:'');
  if(list.length){
   $('resInfo').textContent=(filtered?'Найдено демо-профилей: ':'Показаны все демо-профили: ')+list.length;
   $('pros').innerHTML=list.map(cardHTML).join('');
   $('emptyBox').innerHTML='';
+ }else if(state.favOnly&&!favs.length){
+  $('resInfo').textContent='';$('pros').innerHTML='';
+  $('emptyBox').innerHTML='<div class="empty"><strong>В избранном пусто</strong>Нажмите ♥ на карточке, чтобы сохранить специалиста.<div class="btns"><button class="btn2" type="button" data-act="showall">Показать всех</button></div></div>';
  }else{
   $('resInfo').textContent='';
   $('pros').innerHTML='';
@@ -230,7 +275,7 @@ function render(){
 }
 function readInputs(){state.service=$('service').value.trim();state.city=$('location').value.trim()}
 function scrollToCatalog(){$('catalog').scrollIntoView({behavior:'smooth',block:'start'})}
-function resetAll(){state.category='';state.service='';state.city='';$('service').value='';$('location').value='';render()}
+function resetAll(){state.favOnly=false;state.category='';state.service='';state.city='';$('service').value='';$('location').value='';render()}
 function pick(value){state.category=value;state.service='';$('service').value='';readInputs();render();scrollToCatalog()}
 function focusCity(){window.scrollTo({top:0,behavior:'smooth'});setTimeout(function(){$('location').focus({preventScroll:true})},350)}
 
@@ -239,13 +284,21 @@ $('service').addEventListener('input',function(){readInputs();render()});
 $('location').addEventListener('input',function(){readInputs();render()});
 $('chips').addEventListener('click',function(e){const b=e.target.closest('[data-cat]');if(!b)return;state.category=b.getAttribute('data-cat');render()});
 $('resetBtn').addEventListener('click',function(e){e.preventDefault();resetAll()});
-$('pros').addEventListener('click',function(e){const b=e.target.closest('[data-act="req"]');if(b)openRequest(b.getAttribute('data-id'))});
+$('pros').addEventListener('click',function(e){const b=e.target.closest('[data-act]');if(!b)return;const id=b.getAttribute('data-id');if(b.getAttribute('data-act')==='fav')toggleFav(id);else openRequest(id)});
+$('favBtn').addEventListener('click',function(){state.favOnly=!state.favOnly;render()});
+$('sort').addEventListener('change',function(){state.sort=this.value;render()});
+$('shareBtn').addEventListener('click',function(){const u=searchURL();u.hash='catalog';const url=u.toString();
+ function copy(){if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){notify('Ссылка скопирована')},function(){prompt('Скопируйте ссылку',url)})}else prompt('Скопируйте ссылку',url)}
+ if(navigator.share)navigator.share({title:'PROFINDER',url:url}).catch(function(e){if(e.name!=='AbortError')copy()});else copy()});
+document.querySelector('.popular').addEventListener('click',function(e){const b=e.target.closest('[data-q]');if(!b)return;state.category='';state.favOnly=false;$('service').value=b.getAttribute('data-q');readInputs();render();scrollToCatalog()});
 $('emptyBox').addEventListener('click',function(e){const b=e.target.closest('[data-act]');if(!b)return;if(b.getAttribute('data-act')==='showall')resetAll();else openRegister()});
 
 /* ===== ОКНА И ФОРМЫ ===== */
 let lastFocus=null,currentProfile=null;
-function openModal(id,focusId){lastFocus=document.activeElement;$(id).classList.add('open');document.body.classList.add('lock');setTimeout(function(){const f=$(focusId);if(f)f.focus()},60)}
-function closeModal(id){$(id).classList.remove('open');if(!document.querySelector('.overlay.open'))document.body.classList.remove('lock');if(lastFocus&&lastFocus.focus){try{lastFocus.focus({preventScroll:true})}catch(e){}}}
+function closeAll(){document.querySelectorAll('.overlay.open').forEach(function(o){closeModal(o.id)})}
+function backButton(show){try{const b=window.Telegram.WebApp.BackButton;if(show)b.show();else b.hide()}catch(e){}}
+function openModal(id,focusId){lastFocus=document.activeElement;$(id).classList.add('open');document.body.classList.add('lock');backButton(true);setTimeout(function(){const f=$(focusId);if(f)f.focus()},60)}
+function closeModal(id){$(id).classList.remove('open');if(!document.querySelector('.overlay.open')){document.body.classList.remove('lock');backButton(false)}if(lastFocus&&lastFocus.focus){try{lastFocus.focus({preventScroll:true})}catch(e){}}}
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.overlay.open').forEach(function(o){closeModal(o.id)})}});
 function err(id,msg){const e=$(id+'Err');if(e)e.textContent=msg||'';const f=$(id);if(f&&f.classList)f.classList.toggle('bad',!!msg);return !msg}
 function clearErrors(formId){$(formId).querySelectorAll('.err').forEach(function(e){e.textContent=''});$(formId).querySelectorAll('.bad').forEach(function(e){e.classList.remove('bad')})}
@@ -280,6 +333,7 @@ $('reqForm').addEventListener('submit',function(e){
 
 /* Регистрация специалиста (пока без сервера) */
 function openRegister(){
+ if(FORM_URL){window.open(FORM_URL,'_blank','noopener');return}
  $('regForm').reset();clearErrors('regForm');showForm('reg');
  openModal('regModal','regName');
 }
@@ -309,7 +363,8 @@ $('regForm').addEventListener('submit',function(e){
 /* ===== ЗАПУСК ===== */
 $('cityList').innerHTML=CITIES.map(function(c){return '<option value="'+esc(c)+'"></option>'}).join('');
 $('regCat').innerHTML='<option value="">Выберите категорию</option>'+CATEGORIES.map(function(c){return '<option>'+esc(c)+'</option>'}).join('');
-render();
+loadURL();render();
+try{window.Telegram.WebApp.BackButton.onClick(closeAll)}catch(e){}
 /* Telegram Mini App: если сайт открыт внутри Telegram — сообщаем, что он загружен, и раскрываем окно. В обычном браузере ничего не меняется. */
 try{if(window.Telegram&&window.Telegram.WebApp){window.Telegram.WebApp.ready();window.Telegram.WebApp.expand()}}catch(e){}
 </script>
