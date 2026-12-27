@@ -42,10 +42,12 @@ section{scroll-margin-top:8px}
 :focus-visible{outline:3px solid #7aa0ff;outline-offset:2px}
 @media(max-width:760px){.tools{width:100%}.tools select{flex:1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+#splash{position:fixed;inset:0;z-index:50;background:#101827;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;cursor:pointer;animation:splash .5s ease 2s forwards}#splash b{font-size:34px;letter-spacing:-1.2px}#splash b span{color:#356DFF}#splash small{font-size:16px;color:#aebbd0}@keyframes splash{to{opacity:0;visibility:hidden}}
 </style>
 <script src="https://telegram.org/js/telegram-web-app.js?64"></script>
 </head>
 <body>
+<div id="splash" onclick="this.remove()"><b>PRO<span>FINDER</span></b><small>Сайт сделал Сефик на компе</small></div>
 <header>
  <div class="wrap nav">
   <a class="logo" href="#">PRO<span>FINDER</span></a>
